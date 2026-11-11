@@ -1,0 +1,64 @@
+{
+  "status": "passed",
+  "kind": "raw_and_existing_export_reconciliation",
+  "snapshot_sha256": "c19d385e7f4731a77e59ebfd763fd49e35e7ac4128d0aaf41b5717709cd75a68",
+  "publication": "4b08bd51c092465783304f887d766d47",
+  "database_or_ui_rerun": false,
+  "source_receipts": {
+    "Automatoes/Resources.csv": {
+      "sha256": "8b3d980fc7b3646c746dfc577af59159a49eef31770b84898502ecc5ef1d45f5",
+      "bytes": 8087
+    },
+    "Digilog/Production.csv": {
+      "sha256": "88bd324cf9f116c71516415ef8c6cdf82640a70dc94c387dd2106ce0ed124eca",
+      "bytes": 1054
+    },
+    "Reference/Production.csv": {
+      "sha256": "5124bacfd527a155c7fde61762a793a3192546253e9f442b42b7583ba3a69b65",
+      "bytes": 1086
+    }
+  },
+  "export_sha256": {
+    "project-submit/demo-videos/clickhouse/br-02/downloads/water-Automatoes-2020-03-02_2020-03-03-summary.json": "6255be374511a825c4a7b29e32d1fdd365050b79d0b5a327e6b443bd8b4ada40",
+    "project-submit/demo-videos/clickhouse/br-05/downloads/harvest-Digilog-2020-02-19_2020-02-19-summary.json": "d1c499ae8a78647f38ebd49b176f6664a956ba8ad50abdb4f5e2d982ef480d67"
+  },
+  "br02": {
+    "compartment": "Automatoes",
+    "start": "2020-03-02",
+    "end_exclusive": "2020-03-04",
+    "expected_days": 2,
+    "paired_days": 2,
+    "irrigation_l_m2": "9.36",
+    "drain_l_m2": "3.89",
+    "drain_fraction_pct": "41.559829059829059829059829059829059829059829059829",
+    "outside_rule_days": 1,
+    "rule_version": "walkthrough-water:Automatoes:v1",
+    "basis_status": "assumed_unverified"
+  },
+  "br05": {
+    "compartment": "Digilog",
+    "date": "2020-02-19",
+    "a_kg_m2": "0.05",
+    "b_kg_m2": "0.1",
+    "share_b_pct": "66.666666666666666666666666666666666666666666666667",
+    "window_records": 1,
+    "snapshot_records": 23,
+    "snapshot_complete": true,
+    "rule_version": "harvest-demo-b10:Digilog:v2",
+    "whole_cycle_a": "13.51",
+    "whole_cycle_b": "0.70322",
+    "whole_cycle_share_b_pct": "4.9476473311466367227130797947263181742068299794135"
+  },
+  "reference": {
+    "raw_records": 24,
+    "in_cycle_records": 23,
+    "outside_cycle_records": 1,
+    "outside_date": "2019-02-14",
+    "excluded_a_kg_m2": "0.32",
+    "note": "Raw date membership verified; frozen completeness behavior comes from code/accepted evidence"
+  },
+  "synthetic_fixtures": {
+    "water_ratio_pct": "35",
+    "harvest_share_b_pct": "6.25"
+  }
+}

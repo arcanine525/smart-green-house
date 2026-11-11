@@ -44,3 +44,10 @@ identity/text, checksums bảy video/21exports và Compose. Gói thiếu video t
 hoặc tên/MSSV còn placeholder chỉ được qua chế độ **pre-video**. Sau user hoàn tất,
 build lại PDFs/manifest rồi bỏ `--pre-video` để kiểm cấu trúc đủ bốn sản phẩm.
 Ghi hình, nghe/xem và kiểm nơi nộp vẫn do nhóm thực hiện, không tự nộp qua script.
+
+## Review riêng BR-02 và BR-05
+
+[Bộ chuẩn bị presentation BR-02/BR-05](presentation-br02-br05/README.md) theo khung
+6–8 phút user chọn, có lời thoại chính 7 phút, sáu slide gợi ý, công thức/ví dụ,
+clip demo, FAQ và checklist review. Số minh họa đã đối chiếu lại offline với raw
+và exports đã ghim. Đây là tài liệu luyện/review, chưa thay deck/report PDF hiện tại.

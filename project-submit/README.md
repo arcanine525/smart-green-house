@@ -94,3 +94,10 @@ chín màn hình, sáu BR, bảy exports và sensor30events; scenario cũ giữ 
 Source ZIP loại riêng evidence kiểm gói và delivery manifest sinh ra để tránh
 checksum tự tham chiếu. Bằng chứng bàn giao đầy đủ nằm trong repository và thư
 mục `project-submit/` bên ngoài ZIP; các phần này không cần cho runtime ứng dụng.
+
+## Chuẩn bị phần trình bày BR-02/BR-05
+
+[Bản review chi tiết](../docs/submission/presentation-br02-br05/README.md) ·
+[Lời thoại 7 phút](../docs/submission/presentation-br02-br05/talk-track.md).
+Khung user chọn 6–8 phút; gồm sáu slide nội dung gợi ý, số liệu đã kiểm,
+video timecodes và câu hỏi phản biện. Chưa thay slide/report PDF chính thức.

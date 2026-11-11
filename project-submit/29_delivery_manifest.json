@@ -1,7 +1,7 @@
 {
   "kind": "pre_video_delivery_bundle",
   "group_id": "29",
-  "source_base_head": "7689c370ca4f0298589ca752f542cfce27784f70",
+  "source_base_head": "b0ea57e3a4ca9e86bf2bae2dbf44981e7cb06035",
   "source_identity": "Per-file hashes in ZIP source-manifest.json; base HEAD is not claimed as an exact clean source commit",
   "artifacts": [
     {
@@ -31,13 +31,13 @@
     },
     {
       "file": "29_application.zip",
-      "bytes": 27318258,
-      "sha256": "d8f847d71568fbb573f53e3b2651b8eedc72c852b3ea903b2b822153dbd5a7e6"
+      "bytes": 27348347,
+      "sha256": "411072a7d9240cc8e32a7b5cb22a8cdf57e73f88185bf9c92743ad5c0c1fc760"
     },
     {
       "file": "README.md",
-      "bytes": 5916,
-      "sha256": "2033d61d0e85caa60fc1d274c14d9e6fe80d9eea6690a5042a614a2e533f25e9"
+      "bytes": 6312,
+      "sha256": "891f6d74ae78b9c53f44cf638cfe97af8f83a03fd55691aba3190d7c214ab402"
     },
     {
       "file": "group.json",
