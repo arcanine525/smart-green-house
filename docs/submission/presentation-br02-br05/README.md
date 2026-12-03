@@ -11,6 +11,7 @@ chưa đo bằng một lượt trình bày có người nói.
 | Đọc để làm gì? | Tài liệu |
 |---|---|
 | Luyện phần nói 7 phút và nội dung sáu slide | [Talk track có mốc thời gian](talk-track.md) |
+| Thuyết minh khi phát trọn hai video, khoảng 7 phút | [Transcript từng bước BR-02 và BR-05](demo-transcript.md) |
 | Hiểu và trình bày lượng tưới/drain | [BR-02: nội dung, công thức, demo, phản biện](br-02.md) |
 | Hiểu và trình bày thu hoạch A/B | [BR-05: nội dung, công thức, demo, phản biện](br-05.md) |
 | Chốt nội dung trước khi sửa deck | [Checklist review](review-checklist.md) |
